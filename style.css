@@ -1,0 +1,114 @@
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  height: 100vh;
+  width: 100vw; /* Ensure full width */
+  background: linear-gradient(to right, #f9d423, #ff4e50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden; /* Optional: prevent scrollbars */
+}
+
+/* Container */
+.container {
+  background-color: #ffffffcc;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+  align-items: center; /* Optional: center inner items horizontally */
+}
+
+/* Label */
+label {
+  align-self: flex-start; /* Left-align the label */
+  font-weight: 600;
+  color: #333;
+}
+
+/* Input field */
+input[type="text"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #ff4e50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #e04344;
+}
+
+/* Result box */
+#result-div {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+/* Grouped buttons under main button */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 10px;
+  background-color: #f1c40f;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-group button:hover {
+  background-color: #d4ac0d;
+}
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  button, .button-group button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  input[type="text"] {
+    font-size: 14px;
+    padding: 10px;
+  }
+} 
